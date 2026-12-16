@@ -1,0 +1,13 @@
+name = "Create: Continuum (Vanilla Backport Integration)"
+filename = "create_continuum-1.0.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qGSCOjVE/versions/B6xXrx6O/create_continuum-1.0.0-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "0fa8561169103e728ef3fdbcc651e302b1242bf990c38031787c85cd4f72a815459d4dcbd0cb9a22760b8725d4301af15c832eea8c7735303e21ee9f652eef55"
+
+[update]
+[update.modrinth]
+mod-id = "qGSCOjVE"
+version = "B6xXrx6O"

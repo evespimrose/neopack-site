@@ -1,0 +1,13 @@
+name = "Create: Colorful Pipes"
+filename = "Create_Colorful_Pipes_NeoForge-2.4.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Bug7e6Xo/versions/mG7eomfc/Create_Colorful_Pipes_NeoForge-2.4.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "bcca0d01f2cc177005d637910577b7c99fdb5a321c3b7fedf23c35e41ebfae8b72f064a9a1eef8390f341106fb2e64758342180934e5d90c6fc59be7e092105e"
+
+[update]
+[update.modrinth]
+mod-id = "Bug7e6Xo"
+version = "mG7eomfc"

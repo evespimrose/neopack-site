@@ -1,0 +1,13 @@
+name = "Create: Colored Controllers"
+filename = "createcoloredcontrollers-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LWR06fZl/versions/giei6XES/createcoloredcontrollers-1.1.0.jar"
+hash-format = "sha512"
+hash = "27a4a7b5032db4b0813c02961c17a5f401ba95c0bfc34c08a573a91e126c531ee9a67609e704f477892cc75499952decee1b908386e464500e7d58f525fcc62e"
+
+[update]
+[update.modrinth]
+mod-id = "LWR06fZl"
+version = "giei6XES"
