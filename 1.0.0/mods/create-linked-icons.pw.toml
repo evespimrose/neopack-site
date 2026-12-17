@@ -1,0 +1,13 @@
+name = "Create: Linked Icons"
+filename = "linkedicons-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F5KbdD3K/versions/IYaq42fl/linkedicons-1.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "6bc172f141943e130d12e647611204455519fac5382bcf6bcf1d7dc7b50eb1424228b17ad7272df0559c216a83ddf0efab7b7fff34cb8e8eb3927f4791a771e1"
+
+[update]
+[update.modrinth]
+mod-id = "F5KbdD3K"
+version = "IYaq42fl"

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neo 모드팩 이전 버전 보기</title>
+<meta name="description" content="게시된 모든 모드팩 버전과 packwiz 주소.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="../">Neo</a>
+    <nav aria-label="구역 이동">
+      <a href="../">최신 안내</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="page-head wrap" id="top" aria-labelledby="title">
+    <h1 id="title">이전 버전 보기</h1>
+    <p class="lead">게시된 모든 팩 버전입니다. 한 번 게시한 버전은 바뀌지 않고, 구성이 달라지면 새 버전으로 나누어 게시합니다.</p>
+  </section>
+
+  <section class="band wrap" aria-labelledby="h-versions">
+    <hr class="rack">
+    <h2 id="h-versions">팩 버전</h2>
+    <p class="prose">최신 버전이 맨 위에 있습니다. 설치 방법은 각 버전의 안내 페이지에 있고, packwiz 주소는 그 안내대로 설치기 명령에 넣습니다.</p>
+    <table class="versions" role="table">
+      <caption class="vh">게시된 팩 버전, 최신순</caption>
+      <thead role="rowgroup">
+        <tr role="row">
+          <th scope="col" role="columnheader">버전</th>
+          <th scope="col" role="columnheader">상태</th>
+          <th scope="col" role="columnheader">Minecraft</th>
+          <th scope="col" role="columnheader">NeoForge</th>
+          <th scope="col" role="columnheader">모드 수</th>
+          <th scope="col" role="columnheader">게시일</th>
+          <th scope="col" role="columnheader">안내 페이지</th>
+          <th scope="col" role="columnheader">packwiz 주소</th>
+        </tr>
+      </thead>
+      <tbody role="rowgroup">
+      <tr role="row">
+        <th scope="row" role="rowheader">2.0.0</th>
+        <td role="cell" data-label="상태"><span class="state current">최신</span></td>
+        <td role="cell" data-label="Minecraft">1.21.1</td>
+        <td role="cell" data-label="NeoForge">21.1.268</td>
+        <td role="cell" data-label="모드 수" class="num">173개</td>
+        <td role="cell" data-label="게시일" class="num">2026-12-17</td>
+        <td role="cell" data-label="안내 페이지" class="wide"><a href="../2.0.0/">2.0.0 안내 보기</a></td>
+        <td role="cell" data-label="packwiz 주소" class="wide">
+        <div class="cmd"><code data-copy data-copy-label="2.0.0 packwiz 주소 복사" data-copy-done="주소를 복사했습니다." data-copy-fallback="주소를 선택했습니다. Ctrl+C 로 복사하세요.">https:/<wbr>/<wbr>evespimrose.github.io/<wbr>neopack-site/<wbr>2.0.0/<wbr>pack.toml</code></div>
+        </td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">1.0.0</th>
+        <td role="cell" data-label="상태"><span class="state archived">이전 버전</span></td>
+        <td role="cell" data-label="Minecraft">1.21.1</td>
+        <td role="cell" data-label="NeoForge">21.1.234</td>
+        <td role="cell" data-label="모드 수" class="num">172개</td>
+        <td role="cell" data-label="게시일" class="num">2026-12-16</td>
+        <td role="cell" data-label="안내 페이지" class="wide"><a href="../1.0.0/">1.0.0 안내 보기</a></td>
+        <td role="cell" data-label="packwiz 주소" class="wide">
+        <div class="cmd"><code data-copy data-copy-label="1.0.0 packwiz 주소 복사" data-copy-done="주소를 복사했습니다." data-copy-fallback="주소를 선택했습니다. Ctrl+C 로 복사하세요.">https:/<wbr>/<wbr>evespimrose.github.io/<wbr>neopack-site/<wbr>1.0.0/<wbr>pack.toml</code></div>
+        <p class="row-note">루트 주소 <code>https:/<wbr>/<wbr>evespimrose.github.io/<wbr>neopack-site/<wbr>pack.toml</code> 와 같은 팩이며 호환을 위해 고정되어 있습니다.</p>
+        </td>
+      </tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>이 페이지는 versions.json 에서 만들었습니다. 팩은 <a href="https://packwiz.infra.link/">packwiz</a>로 관리합니다.</p>
+  </div>
+</footer>
+<p class="vh" id="copystatus" role="status"></p>
+</body>
+</html>

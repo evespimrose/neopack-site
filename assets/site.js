@@ -35,12 +35,13 @@
     button.type = 'button';
     button.className = 'btn copy';
     button.textContent = '복사';
+    if (code.dataset.copyLabel) button.setAttribute('aria-label', code.dataset.copyLabel);
     let timer;
     button.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(code.textContent);
         button.textContent = '복사됨';
-        notice.textContent = '명령을 복사했습니다.';
+        notice.textContent = code.dataset.copyDone ?? '명령을 복사했습니다.';
       } catch {
         const range = document.createRange();
         range.selectNodeContents(code);
@@ -48,7 +49,7 @@
         selection.removeAllRanges();
         selection.addRange(range);
         button.textContent = '선택됨';
-        notice.textContent = '명령을 선택했습니다. Ctrl+C 로 복사하세요.';
+        notice.textContent = code.dataset.copyFallback ?? '명령을 선택했습니다. Ctrl+C 로 복사하세요.';
       }
       clearTimeout(timer);
       timer = setTimeout(() => {

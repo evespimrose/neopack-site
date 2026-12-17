@@ -658,6 +658,176 @@ input[type="search"] {
   }
 }
 
+/* 이전 버전 알림 */
+.notice {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-2);
+}
+
+.notice .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: var(--s5);
+}
+
+.notice p {
+  padding-block: var(--s2);
+}
+
+.notice strong {
+  font-weight: 600;
+}
+
+.notice .notice-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--s5);
+  padding-block: 0;
+}
+
+.notice-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* 이전 버전 보기 */
+.page-head {
+  padding-block: var(--s7) var(--s6);
+}
+
+.page-head h1 {
+  margin-bottom: var(--s4);
+  font-size: var(--t-hero);
+  line-height: 1.1;
+}
+
+.versions {
+  width: 100%;
+  margin-top: var(--s5);
+  border-collapse: collapse;
+  border-bottom: 1px solid var(--line);
+}
+
+.versions th,
+.versions td {
+  padding: var(--s3);
+  border-top: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.versions th,
+.versions td.num,
+.versions td a {
+  white-space: nowrap;
+}
+
+.versions thead th {
+  border-top: 0;
+  color: var(--muted);
+  font-size: var(--t-sm);
+  font-weight: 400;
+}
+
+.versions tbody th {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.versions td a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.versions .cmd {
+  flex-direction: column;
+  margin-top: 0;
+}
+
+.row-note {
+  margin-top: var(--s2);
+  color: var(--muted);
+  font-size: var(--t-sm);
+}
+
+.row-note code {
+  overflow-wrap: anywhere;
+}
+
+.state {
+  display: inline-block;
+  padding: 0 var(--s2);
+  border: 1px solid var(--control);
+  border-radius: var(--r1);
+  font-size: var(--t-sm);
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.state.current {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
+@media (max-width: 999px) {
+  .versions {
+    border-bottom: 0;
+  }
+
+  .versions thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .versions,
+  .versions tbody {
+    display: block;
+  }
+
+  .versions tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s3) var(--s4);
+    margin-top: var(--s4);
+    padding: var(--s4);
+    border: 1px solid var(--line);
+    border-radius: var(--r2);
+    background: var(--surface);
+  }
+
+  .versions th,
+  .versions td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+
+  .versions tbody th {
+    grid-column: 1 / -1;
+    font-size: var(--t-lg);
+  }
+
+  .versions td.wide {
+    grid-column: 1 / -1;
+  }
+
+  .versions td::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--muted);
+    font-size: var(--t-sm);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .btn:active {
     transform: none;

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "latest": "2.0.0",
+  "versions": [
+    {
+      "version": "2.0.0",
+      "path": "2.0.0/",
+      "packId": "f308310152c5fbd291ea26c28507556128ffdfdc0af8b718175bb3b1a2338016",
+      "minecraft": "1.21.1",
+      "neoforge": "21.1.268",
+      "mods": 173,
+      "shaders": 2,
+      "published": "2026-12-17",
+      "status": "current"
+    },
+    {
+      "version": "1.0.0",
+      "path": "1.0.0/",
+      "packId": "6db080c80c016644d4c2f61cc8e52116a4a7e12c43f2c322bcc3fed88dfe56d2",
+      "minecraft": "1.21.1",
+      "neoforge": "21.1.234",
+      "mods": 172,
+      "shaders": 2,
+      "published": "2026-12-16",
+      "status": "archived",
+      "legacyRootAlias": true
+    }
+  ]
+}

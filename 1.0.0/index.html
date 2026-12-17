@@ -1,0 +1,1196 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neo 모드팩 1.0.0</title>
+<meta name="description" content="Create와 애드온 중심의 마인크래프트 1.21.1 NeoForge 모드팩. 설치 방법과 모드 목록.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div class="notice" role="note">
+  <div class="wrap">
+    <p><strong>이전 버전입니다.</strong> 최신은 2.0.0입니다.</p>
+    <p class="notice-links"><a href="../2.0.0/">최신 버전 안내</a><a href="../archive/">이전 버전 보기</a></p>
+  </div>
+</div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Neo</a>
+    <nav aria-label="구역 이동">
+      <a href="#install">설치 방법</a>
+      <a href="#mods">모드 목록</a>
+      <a href="#notes">알아두기</a>
+      <a href="../archive/">이전 버전 보기</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero wrap" id="top" aria-labelledby="title">
+    <div class="hero-copy">
+      <h1 id="title">Neo</h1>
+      <p class="lead">Create와 애드온 중심의 마인크래프트 NeoForge 모드팩입니다. Prism Launcher에 한 번 등록해 두면 실행할 때마다 모드를 자동으로 맞춥니다.</p>
+      <p class="actions"><a class="btn primary" href="#install">설치 방법</a><a class="btn" href="#mods">모드 목록</a><a class="btn" href="../archive/">이전 버전 보기</a></p>
+    </div>
+    <aside class="plate" aria-label="팩 사양">
+      <hr class="rack">
+      <svg class="gears" viewBox="0 0 220 150" aria-hidden="true" focusable="false">
+  <path d="M119.9 62.7L131.7 62.0L133.7 67.9L124.1 74.7L125.0 83.0L135.9 87.5L135.2 93.7L123.6 95.6L120.8 103.5L128.6 112.3L125.3 117.5L114.0 114.2L108.1 120.1L111.4 131.4L106.1 134.8L97.4 126.8L89.4 129.6L87.5 141.2L81.3 141.9L76.9 131.0L68.5 130.0L61.7 139.7L55.8 137.6L56.6 125.8L49.5 121.3L39.2 127.1L34.8 122.7L40.6 112.4L36.1 105.3L24.3 106.0L22.3 100.1L31.9 93.3L31.0 85.0L20.1 80.5L20.8 74.3L32.4 72.4L35.2 64.5L27.4 55.7L30.7 50.5L42.0 53.8L47.9 47.9L44.6 36.6L49.9 33.2L58.6 41.2L66.6 38.4L68.5 26.8L74.7 26.1L79.1 37.0L87.5 38.0L94.3 28.3L100.2 30.4L99.4 42.2L106.5 46.7L116.8 40.9L121.2 45.3L115.4 55.6Z"/>
+  <circle cx="78" cy="84" r="20"/>
+  <circle cx="78" cy="84" r="6"/>
+  <path d="M141.6 57.6L133.1 54.6L133.2 48.4L141.7 45.6L144.6 38.0L140.1 30.2L144.1 25.6L152.5 28.9L159.5 25.0L161.1 16.1L167.2 15.1L171.4 23.0L179.4 24.6L186.2 18.8L191.5 21.9L189.7 30.7L194.8 37.0L203.8 37.0L205.8 42.8L198.8 48.4L198.7 56.4L205.6 62.2L203.4 68.0L194.4 67.7L189.1 73.8L190.7 82.7L185.3 85.7L178.6 79.7L170.6 81.0L166.1 88.8L160.0 87.6L158.8 78.7L151.8 74.6L143.4 77.7L139.5 72.9L144.2 65.2Z"/>
+  <circle cx="170" cy="52" r="12"/>
+  <circle cx="170" cy="52" r="4"/>
+</svg>
+      <dl class="spec">
+        <div><dt>팩 버전</dt><dd>1.0.0</dd></div>
+        <div><dt>마인크래프트</dt><dd>1.21.1</dd></div>
+        <div><dt>NeoForge</dt><dd>21.1.234</dd></div>
+        <div><dt>모드</dt><dd>172개</dd></div>
+        <div><dt>셰이더</dt><dd>2개</dd></div>
+        <div><dt>팩 형식</dt><dd>packwiz</dd></div>
+      </dl>
+    </aside>
+  </section>
+
+  <section class="band wrap" id="install" aria-labelledby="h-install">
+    <hr class="rack">
+    <h2 id="h-install">설치 방법</h2>
+    <ol class="steps" role="list">
+      <li>
+        <div>
+          <h3>Prism Launcher 설치</h3>
+          <p><a href="https://prismlauncher.org/download/">Prism Launcher</a>를 내려받아 설치합니다.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>인스턴스 만들기</h3>
+          <p>새 인스턴스를 만들 때 마인크래프트와 NeoForge 버전을 아래 값으로 고릅니다. 마인크래프트 1.21.1, NeoForge 21.1.234. 다른 버전을 고르면 모드가 맞지 않을 수 있습니다.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>설치기 넣기</h3>
+          <p><a href="https://github.com/packwiz/packwiz-installer-bootstrap/releases">packwiz-installer-bootstrap.jar</a>를 내려받아 인스턴스의 Minecraft 폴더에 넣습니다. options.txt가 있는 폴더입니다.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>실행 전 명령 등록</h3>
+          <p>인스턴스 설정의 Custom commands에서 Custom commands를 켜고, Pre-launch command 칸에 아래 명령을 붙여 넣습니다. 한국어 화면에서는 항목 이름이 다를 수 있습니다.</p>
+          <div class="cmd"><code data-copy>&quot;$INST_JAVA&quot; -jar packwiz-installer-bootstrap.jar https://evespimrose.github.io/neopack-site/1.0.0/pack.toml</code></div>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>실행</h3>
+          <p>인스턴스를 실행하면 설치기가 모드를 내려받습니다. 첫 실행은 시간이 걸립니다. 이후에는 실행할 때마다 팩의 변경분을 확인해 맞춥니다.</p>
+        </div>
+      </li>
+    </ol>
+    <h3 class="sub">서버 운영자</h3>
+    <p class="prose">서버 폴더에서 아래 명령을 실행하면 서버용 모드만 받습니다. 클라이언트 전용 모드는 건너뜁니다.</p>
+    <div class="cmd"><code data-copy>java -jar packwiz-installer-bootstrap.jar -g -s server https://evespimrose.github.io/neopack-site/1.0.0/pack.toml</code></div>
+    <h3 class="sub">팩 주소</h3>
+    <div class="cmd"><code data-copy>https://evespimrose.github.io/neopack-site/1.0.0/pack.toml</code></div>
+  </section>
+
+  <section class="band wrap" id="mods" aria-labelledby="h-mods">
+    <hr class="rack">
+    <h2 id="h-mods">모드 목록</h2>
+    <p class="prose">이름을 누르면 Modrinth 또는 CurseForge의 모드 페이지가 열립니다. 대상은 모드가 설치되는 쪽입니다.</p>
+    <div class="tools" id="tools" hidden>
+      <div class="field">
+        <label for="q">모드 이름</label>
+        <input id="q" type="search" autocomplete="off" placeholder="예: create">
+      </div>
+      <fieldset class="seg">
+        <legend>대상</legend>
+        <div class="seg-row">
+        <label><input type="radio" name="side" value="all" checked><span>전체</span><span class="num">172</span></label>
+        <label><input type="radio" name="side" value="both"><span>양쪽</span><span class="num">134</span></label>
+        <label><input type="radio" name="side" value="client"><span>클라이언트</span><span class="num">38</span></label>
+        </div>
+      </fieldset>
+    </div>
+    <p class="count" id="modstatus" role="status"></p>
+    <div class="modhead" aria-hidden="true"><span>이름</span><span>대상</span><span>출처</span><span>파일</span></div>
+    <ul class="modlist" id="modlist">
+<li data-side="both" data-name="additional lights additional_lights-neoforge-1.21-2.1.10.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/384991" title="Additional Lights">Additional Lights</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="additional_lights-neoforge-1.21-2.1.10.jar">additional_lights-neoforge-1.21-2.1.10.jar</span>
+</li>
+<li data-side="client" data-name="advancement plaques [neo/forge] advancementplaques-1.21.1-neoforge-1.6.8.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/499826" title="Advancement Plaques [Neo/Forge]">Advancement Plaques [Neo/Forge]</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="AdvancementPlaques-1.21.1-neoforge-1.6.8.jar">AdvancementPlaques-1.21.1-neoforge-1.6.8.jar</span>
+</li>
+<li data-side="both" data-name="alltheleaks (memory leak fix) alltheleaks-1.1.9+1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1091339" title="AllTheLeaks (Memory Leak Fix)">AllTheLeaks (Memory Leak Fix)</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="alltheleaks-1.1.9+1.21.1-neoforge.jar">alltheleaks-1.1.9+1.21.1-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="appleskin appleskin-neoforge-mc1.21-3.0.9.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/EsAfCjCV" title="AppleSkin">AppleSkin</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="appleskin-neoforge-mc1.21-3.0.9.jar">appleskin-neoforge-mc1.21-3.0.9.jar</span>
+</li>
+<li data-side="both" data-name="architectury api architectury-13.0.8-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/lhGA9TYQ" title="Architectury API">Architectury API</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="architectury-13.0.8-neoforge.jar">architectury-13.0.8-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="baby animals mod – tiny takeover backport (forge/neoforge) tiny_takeover_backport-2.0.0-neoforge-1.21.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1587176" title="Baby Animals Mod – Tiny Takeover Backport (Forge/NeoForge)">Baby Animals Mod – Tiny Takeover Backport (Forge/NeoForge)</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="tiny_takeover_backport-2.0.0-neoforge-1.21.1.jar">tiny_takeover_backport-2.0.0-neoforge-1.21.1.jar</span>
+  <p class="mod-note">CurseForge가 외부 설치를 막아 설치기가 직접 받지 못합니다. 설치기가 안내하는 페이지에서 jar를 받아 mods 폴더에 넣어 주세요.</p>
+</li>
+<li data-side="both" data-name="caelus api caelus-neoforge-7.0.1+1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/40FYwb4z" title="Caelus API">Caelus API</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="caelus-neoforge-7.0.1+1.21.1.jar">caelus-neoforge-7.0.1+1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="carry on carryon-neoforge-1.21.1-2.2.4.4.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/joEfVgkn" title="Carry On">Carry On</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="carryon-neoforge-1.21.1-2.2.4.4.jar">carryon-neoforge-1.21.1-2.2.4.4.jar</span>
+</li>
+<li data-side="both" data-name="chunky chunky-neoforge-1.4.23.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/fALzjamp" title="Chunky">Chunky</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="Chunky-NeoForge-1.4.23.jar">Chunky-NeoForge-1.4.23.jar</span>
+</li>
+<li data-side="client" data-name="clear gpu cache cleargpucache-1.0.2.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/978783" title="Clear Gpu Cache">Clear Gpu Cache</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="cleargpucache-1.0.2.jar">cleargpucache-1.0.2.jar</span>
+</li>
+<li data-side="both" data-name="cloth config api cloth-config-15.0.140-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/9s6osm5g" title="Cloth Config API">Cloth Config API</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="cloth-config-15.0.140-neoforge.jar">cloth-config-15.0.140-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="collective collective-1.21.1-8.32.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/e0M1UDsY" title="Collective">Collective</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="collective-1.21.1-8.32.jar">collective-1.21.1-8.32.jar</span>
+</li>
+<li data-side="both" data-name="colorful depot colorful_depot-1.3-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/s1I9GeSl" title="Colorful Depot">Colorful Depot</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="colorful_depot-1.3-neoforge.jar">colorful_depot-1.3-neoforge.jar</span>
+</li>
+<li data-side="client" data-name="colorwheel colorwheel-neoforge-1.2.9+mc1.21.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1254143" title="Colorwheel">Colorwheel</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="colorwheel-neoforge-1.2.9+mc1.21.1.jar">colorwheel-neoforge-1.2.9+mc1.21.1.jar</span>
+</li>
+<li data-side="client" data-name="colorwheel patcher colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1285475" title="Colorwheel Patcher">Colorwheel Patcher</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar">colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="concurrent chunk management engine (neoforge) c2me-neoforge-mc1.21.1-0.4.0-alpha.0.112.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/COlSi5iR" title="Concurrent Chunk Management Engine (NeoForge)">Concurrent Chunk Management Engine (NeoForge)</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="c2me-neoforge-mc1.21.1-0.4.0-alpha.0.112.jar">c2me-neoforge-mc1.21.1-0.4.0-alpha.0.112.jar</span>
+</li>
+<li data-side="both" data-name="cosmetic armor reworked cosmeticarmorreworked-1.21.1-v1-neoforge.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/237307" title="Cosmetic Armor Reworked">Cosmetic Armor Reworked</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="cosmeticarmorreworked-1.21.1-v1-neoforge.jar">cosmeticarmorreworked-1.21.1-v1-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="crate delight cratedelight-25.09.22-1.21-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/9rlXSyLg" title="Crate Delight">Crate Delight</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="cratedelight-25.09.22-1.21-neoforge.jar">cratedelight-25.09.22-1.21-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="create create-1.21.1-6.0.10.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/LNytGWDc" title="Create">Create</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create-1.21.1-6.0.10.jar">create-1.21.1-6.0.10.jar</span>
+</li>
+<li data-side="both" data-name="create aeronautics create-aeronautics-bundled-1.21.1-1.3.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/oWaK0Q19" title="Create Aeronautics">Create Aeronautics</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create-aeronautics-bundled-1.21.1-1.3.0.jar">create-aeronautics-bundled-1.21.1-1.3.0.jar</span>
+</li>
+<li data-side="both" data-name="create aeronautics lift patch create-aeronautics-lift-patch-1.1.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/wEWnF0xx" title="Create Aeronautics Lift Patch">Create Aeronautics Lift Patch</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create-aeronautics-lift-patch-1.1.0.jar">create-aeronautics-lift-patch-1.1.0.jar</span>
+</li>
+<li data-side="both" data-name="create aeronautics x curios api compat createaeronauticscurios-neoforge-1.21.1-2.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1532334" title="Create Aeronautics x Curios API Compat">Create Aeronautics x Curios API Compat</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="createaeronauticscurios-neoforge-1.21.1-2.1.jar">createaeronauticscurios-neoforge-1.21.1-2.1.jar</span>
+</li>
+<li data-side="client" data-name="create better fps createbetterfps-1.21.1-1.1.4.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1217518" title="Create Better FPS">Create Better FPS</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="createbetterfps-1.21.1-1.1.4.jar">createbetterfps-1.21.1-1.1.4.jar</span>
+</li>
+<li data-side="both" data-name="create big cannons createbigcannons-5.11.7+mc.1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/GWp4jCJj" title="Create Big Cannons">Create Big Cannons</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createbigcannons-5.11.7+mc.1.21.1.jar">createbigcannons-5.11.7+mc.1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create confectionery create-confectionery1.21.1_v1.1.3b.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/WPE5gRs9" title="Create Confectionery">Create Confectionery</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create-confectionery1.21.1_v1.1.3b.jar">create-confectionery1.21.1_v1.1.3b.jar</span>
+</li>
+<li data-side="both" data-name="create crafts &amp; additions createaddition-1.6.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/kU1G12Nn" title="Create Crafts &amp; Additions">Create Crafts &amp; Additions</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createaddition-1.6.0.jar">createaddition-1.6.0.jar</span>
+</li>
+<li data-side="both" data-name="create deep seas [beta] create_submarine-2.2.4.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/mva5q4qZ" title="Create Deep Seas [BETA]">Create Deep Seas [BETA]</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_submarine-2.2.4.jar">create_submarine-2.2.4.jar</span>
+</li>
+<li data-side="both" data-name="create encased create encased-1.21.1-1.8.1-ht2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/hSSqdyU1" title="Create Encased">Create Encased</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="Create Encased-1.21.1-1.8.1-ht2.jar">Create Encased-1.21.1-1.8.1-ht2.jar</span>
+</li>
+<li data-side="both" data-name="create extra casing create_extra_casing-4.0.4.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/yEGVcr59" title="Create Extra Casing">Create Extra Casing</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_extra_casing-4.0.4.jar">create_extra_casing-4.0.4.jar</span>
+</li>
+<li data-side="both" data-name="create factory logistics create_factory_logistics-1.21.1-1.4.9.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/QMGO17gm" title="Create Factory Logistics">Create Factory Logistics</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_factory_logistics-1.21.1-1.4.9.jar">create_factory_logistics-1.21.1-1.4.9.jar</span>
+</li>
+<li data-side="both" data-name="create goggles creategoggles-1.21.1-6.1.1-[neoforge].jar">
+  <a class="mod-name" href="https://modrinth.com/mod/L1RT5SJc" title="Create Goggles">Create Goggles</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="creategoggles-1.21.1-6.1.1-[NEOFORGE].jar">creategoggles-1.21.1-6.1.1-[NEOFORGE].jar</span>
+</li>
+<li data-side="both" data-name="create jetpack create_jetpack-forge-5.1.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/UbFnAd4l" title="Create Jetpack">Create Jetpack</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_jetpack-forge-5.1.2.jar">create_jetpack-forge-5.1.2.jar</span>
+</li>
+<li data-side="both" data-name="create mechanical extruder create_mechanical_extruder-1.21.1-2.2.1-6.0.10.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/hGAlcCDJ" title="Create Mechanical Extruder">Create Mechanical Extruder</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_mechanical_extruder-1.21.1-2.2.1-6.0.10.jar">create_mechanical_extruder-1.21.1-2.2.1-6.0.10.jar</span>
+</li>
+<li data-side="both" data-name="create more recipes create more recipes-1.21.1-1.2.1-fix1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1103188" title="Create More Recipes">Create More Recipes</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="Create More Recipes-1.21.1-1.2.1-fix1.jar">Create More Recipes-1.21.1-1.2.1-fix1.jar</span>
+</li>
+<li data-side="both" data-name="create more: parallel pipes cmparallelpipes-neoforge-2.0.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/5jfUeix5" title="Create More: Parallel Pipes">Create More: Parallel Pipes</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="cmparallelpipes-neoforge-2.0.2.jar">cmparallelpipes-neoforge-2.0.2.jar</span>
+</li>
+<li data-side="both" data-name="create more: vertical belts cmverticaladditions-neoforge-1.0.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/Byw6UAEI" title="Create More: Vertical Belts">Create More: Vertical Belts</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="cmverticaladditions-neoforge-1.0.0.jar">cmverticaladditions-neoforge-1.0.0.jar</span>
+</li>
+<li data-side="both" data-name="create propulsion: simulated createpropulsion-1.1.4.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/ApkoHNO9" title="Create Propulsion: Simulated">Create Propulsion: Simulated</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createpropulsion-1.1.4.jar">createpropulsion-1.1.4.jar</span>
+</li>
+<li data-side="both" data-name="create slice &amp; dice sliceanddice-neoforge-4.3.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/GmjmRQ0A" title="Create Slice &amp; Dice">Create Slice &amp; Dice</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="sliceanddice-neoforge-4.3.2.jar">sliceanddice-neoforge-4.3.2.jar</span>
+</li>
+<li data-side="both" data-name="create train lights ctl-neoforge-1.1.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/nRC3whhL" title="Create Train Lights">Create Train Lights</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="ctl-neoforge-1.1.1.jar">ctl-neoforge-1.1.1.jar</span>
+</li>
+<li data-side="both" data-name="create: aquatic ambitions create_aquatic_ambitions-1.21.1-2.0.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/9SyaPzp7" title="Create: Aquatic Ambitions">Create: Aquatic Ambitions</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_aquatic_ambitions-1.21.1-2.0.2.jar">create_aquatic_ambitions-1.21.1-2.0.2.jar</span>
+</li>
+<li data-side="both" data-name="create: bells &amp; whistles bellsandwhistles-0.4.7-1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/gJ5afkVv" title="Create: Bells &amp; Whistles">Create: Bells &amp; Whistles</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="bellsandwhistles-0.4.7-1.21.1.jar">bellsandwhistles-0.4.7-1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: blocks &amp; bogies create_bb-1.0.7-1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/j4ARnQwY" title="Create: Blocks &amp; Bogies">Create: Blocks &amp; Bogies</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_bb-1.0.7-1.21.1-Neoforge.jar">create_bb-1.0.7-1.21.1-Neoforge.jar</span>
+</li>
+<li data-side="both" data-name="create: central kitchen create-central-kitchen-2.5.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/btq68HMO" title="Create: Central Kitchen">Create: Central Kitchen</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create-central-kitchen-2.5.0.jar">create-central-kitchen-2.5.0.jar</span>
+</li>
+<li data-side="both" data-name="create: chocolate fountain create_chocolate_fountain-1.21.1-1.1.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/uAn01eey" title="Create: Chocolate Fountain">Create: Chocolate Fountain</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_chocolate_fountain-1.21.1-1.1.0.jar">create_chocolate_fountain-1.21.1-1.1.0.jar</span>
+</li>
+<li data-side="both" data-name="create: colored controllers createcoloredcontrollers-1.1.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/LWR06fZl" title="Create: Colored Controllers">Create: Colored Controllers</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createcoloredcontrollers-1.1.0.jar">createcoloredcontrollers-1.1.0.jar</span>
+</li>
+<li data-side="both" data-name="create: colorful catalysts colorful_catalysts-2.0.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/3ADr1McV" title="Create: Colorful Catalysts">Create: Colorful Catalysts</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="colorful_catalysts-2.0.1.jar">colorful_catalysts-2.0.1.jar</span>
+</li>
+<li data-side="both" data-name="create: colorful pipes create_colorful_pipes_neoforge-2.4.2+1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/Bug7e6Xo" title="Create: Colorful Pipes">Create: Colorful Pipes</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="Create_Colorful_Pipes_NeoForge-2.4.2+1.21.1.jar">Create_Colorful_Pipes_NeoForge-2.4.2+1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: connected create_connected-1.3.2-mc1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/Vg5TIO6d" title="Create: Connected">Create: Connected</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_connected-1.3.2-mc1.21.1.jar">create_connected-1.3.2-mc1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: continuum (vanilla backport integration) create_continuum-1.0.0-1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/qGSCOjVE" title="Create: Continuum (Vanilla Backport Integration)">Create: Continuum (Vanilla Backport Integration)</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_continuum-1.0.0-1.21.1-neoforge.jar">create_continuum-1.0.0-1.21.1-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="create: copycats+ copycats-3.0.4+mc.1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/UT2M39wf" title="Create: Copycats+">Create: Copycats+</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="copycats-3.0.4+mc.1.21.1-neoforge.jar">copycats-3.0.4+mc.1.21.1-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="create: curios jetpack &amp; backtank create_jetpack_curios-1.2.0-neoforge-1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/BBhCMftF" title="Create: Curios Jetpack &amp; Backtank">Create: Curios Jetpack &amp; Backtank</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_jetpack_curios-1.2.0-neoforge-1.21.1.jar">create_jetpack_curios-1.2.0-neoforge-1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: deep dark create_deep_dark-3.0.2-neoforge-1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/knrLSB8n" title="Create: Deep Dark">Create: Deep Dark</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_deep_dark-3.0.2-neoforge-1.21.1.jar">create_deep_dark-3.0.2-neoforge-1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: deep seas - lava fix submarinefix-1.0.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/NgqP2RZb" title="Create: Deep Seas - Lava Fix">Create: Deep Seas - Lava Fix</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="submarinefix-1.0.1.jar">submarinefix-1.0.1.jar</span>
+</li>
+<li data-side="both" data-name="create: diesel generators createdieselgenerators-1.21.1-1.3.14.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/ZM3tt6p1" title="Create: Diesel Generators">Create: Diesel Generators</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createdieselgenerators-1.21.1-1.3.14.jar">createdieselgenerators-1.21.1-1.3.14.jar</span>
+</li>
+<li data-side="both" data-name="create: dragons plus createdragonsplus-1.11.2b.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/dzb1a5WV" title="Create: Dragons Plus">Create: Dragons Plus</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="CreateDragonsPlus-1.11.2b.jar">CreateDragonsPlus-1.11.2b.jar</span>
+</li>
+<li data-side="both" data-name="create: enchantable machinery createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/eqrvp4NK" title="Create: Enchantable Machinery">Create: Enchantable Machinery</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar">createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="create: enchantment industry create-enchantment-industry-2.4.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/JWGBpFUP" title="Create: Enchantment Industry">Create: Enchantment Industry</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create-enchantment-industry-2.4.2.jar">create-enchantment-industry-2.4.2.jar</span>
+</li>
+<li data-side="both" data-name="create: escalated escalated-1.3.1-mc.1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/LyOBYG8Q" title="Create: Escalated">Create: Escalated</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="escalated-1.3.1-mc.1.21.1.jar">escalated-1.3.1-mc.1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: fishery industry createfisheryindustry-5.1.0.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1245539" title="Create: Fishery Industry">Create: Fishery Industry</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="createfisheryindustry-5.1.0.jar">createfisheryindustry-5.1.0.jar</span>
+</li>
+<li data-side="both" data-name="create: food createfood-neoforge-1.21.1-2.6.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/4HnO3el1" title="Create: Food">Create: Food</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createfood-neoforge-1.21.1-2.6.0.jar">createfood-neoforge-1.21.1-2.6.0.jar</span>
+</li>
+<li data-side="both" data-name="create: framed createframed-1.21.1-1.7.3.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/15fFZ3f4" title="Create: Framed">Create: Framed</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createframed-1.21.1-1.7.3.jar">createframed-1.21.1-1.7.3.jar</span>
+</li>
+<li data-side="client" data-name="create: fuel &amp; water information cfwinfo-1.9.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1023209" title="Create: Fuel &amp; Water Information">Create: Fuel &amp; Water Information</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="cfwinfo-1.9.1.jar">cfwinfo-1.9.1.jar</span>
+</li>
+<li data-side="both" data-name="create: hypertubes create_hypertube-0.5.0-alpha-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/ATDdrG1y" title="Create: Hypertubes">Create: Hypertubes</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_hypertube-0.5.0-ALPHA-NEOFORGE.jar">create_hypertube-0.5.0-ALPHA-NEOFORGE.jar</span>
+</li>
+<li data-side="both" data-name="create: integrated farming create-integrated-farming-1.2.6.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/9k1pAsfR" title="Create: Integrated Farming">Create: Integrated Farming</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create-integrated-farming-1.2.6.jar">create-integrated-farming-1.2.6.jar</span>
+</li>
+<li data-side="both" data-name="create: interiors interiors-1.21.1-neoforge-0.6.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/r4Knci2k" title="Create: Interiors">Create: Interiors</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="interiors-1.21.1-neoforge-0.6.1.jar">interiors-1.21.1-neoforge-0.6.1.jar</span>
+</li>
+<li data-side="both" data-name="create: linked icons linkedicons-1.0.1-neoforge-1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/F5KbdD3K" title="Create: Linked Icons">Create: Linked Icons</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="linkedicons-1.0.1-neoforge-1.21.1.jar">linkedicons-1.0.1-neoforge-1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: liquid fuel createliquidfuel-2.1.1-1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/sH9tXU9f" title="Create: Liquid Fuel">Create: Liquid Fuel</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createliquidfuel-2.1.1-1.21.1.jar">createliquidfuel-2.1.1-1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: mobile packages create_mobile_packages-1.21.1-0.7.6.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/1vXRfEHZ" title="Create: Mobile Packages">Create: Mobile Packages</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_mobile_packages-1.21.1-0.7.6.jar">create_mobile_packages-1.21.1-0.7.6.jar</span>
+</li>
+<li data-side="both" data-name="create: more features create_mf-0.1.3-neoforge-1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/bx3EyygU" title="Create: More Features">Create: More Features</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_mf-0.1.3-neoforge-1.21.1.jar">create_mf-0.1.3-neoforge-1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: more girder create-more-girder-2.1.1-neo.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/sPg2LVAd" title="Create: More Girder">Create: More Girder</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create-more-girder-2.1.1-neo.jar">create-more-girder-2.1.1-neo.jar</span>
+</li>
+<li data-side="client" data-name="create: nowheel nowheel-1.0.6+1.21.1neoforge.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1544167" title="Create: Nowheel">Create: Nowheel</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="nowheel-1.0.6+1.21.1neoforge.jar">nowheel-1.0.6+1.21.1neoforge.jar</span>
+</li>
+<li data-side="client" data-name="create: package tooltip create_package_tooltip-1.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/m5yXogoa" title="Create: package tooltip">Create: package tooltip</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_package_tooltip-1.2.jar">create_package_tooltip-1.2.jar</span>
+</li>
+<li data-side="both" data-name="create: power loader create_power_loader-2.0.5-mc1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/wPQ6GgFE" title="Create: Power Loader">Create: Power Loader</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_power_loader-2.0.5-mc1.21.1.jar">create_power_loader-2.0.5-mc1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: prismatic shine createprism-1.2.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/udEtt0b2" title="Create: Prismatic Shine">Create: Prismatic Shine</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createprism-1.2.2.jar">createprism-1.2.2.jar</span>
+</li>
+<li data-side="both" data-name="create: sophisticated backpacks compat create_sophback_compat-1.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/BAEkFrvn" title="Create: Sophisticated Backpacks Compat">Create: Sophisticated Backpacks Compat</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_sophback_compat-1.0.jar">create_sophback_compat-1.0.jar</span>
+</li>
+<li data-side="both" data-name="create: sound of steam pipeorgans-0.8.2+1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/yGttHo06" title="Create: Sound of Steam">Create: Sound of Steam</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="pipeorgans-0.8.2+1.21.1.jar">pipeorgans-0.8.2+1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: threaded trains createthreadedtrains-neoforge-1.21.1-1.0.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/RYJzdkDr" title="Create: Threaded Trains">Create: Threaded Trains</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="createthreadedtrains-neoforge-1.21.1-1.0.0.jar">createthreadedtrains-neoforge-1.21.1-1.0.0.jar</span>
+</li>
+<li data-side="both" data-name="create: tracks tracks-neoforge-1.21.1-1.0.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/iPv9VoMI" title="Create: Tracks">Create: Tracks</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="tracks-neoforge-1.21.1-1.0.1.jar">tracks-neoforge-1.21.1-1.0.1.jar</span>
+</li>
+<li data-side="both" data-name="create: ultimate factory create_ultimate_factory-2.2.4-neoforge-1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/N9QToVpw" title="Create: Ultimate Factory">Create: Ultimate Factory</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_ultimate_factory-2.2.4-neoforge-1.21.1.jar">create_ultimate_factory-2.2.4-neoforge-1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="create: vibrant vaults create_vibrant_vaults-0.3.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/hddN8ksR" title="Create: Vibrant Vaults">Create: Vibrant Vaults</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="create_vibrant_vaults-0.3.2.jar">create_vibrant_vaults-0.3.2.jar</span>
+</li>
+<li data-side="both" data-name="create:belt tweaker create_belt_tweaker-1.0.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1319997" title="Create:Belt Tweaker">Create:Belt Tweaker</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="create_belt_tweaker-1.0.jar">create_belt_tweaker-1.0.jar</span>
+</li>
+<li data-side="both" data-name="cupboard cupboard-1.21.1-3.8.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/326652" title="Cupboard">Cupboard</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="cupboard-1.21.1-3.8.jar">cupboard-1.21.1-3.8.jar</span>
+</li>
+<li data-side="both" data-name="curios api curios-neoforge-9.5.1+1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/vvuO3ImH" title="Curios API">Curios API</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="curios-neoforge-9.5.1+1.21.1.jar">curios-neoforge-9.5.1+1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="delight lib delightlib-26.05.18-1.21-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/rmDY6fYt" title="Delight Lib">Delight Lib</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="delightlib-26.05.18-1.21-neoforge.jar">delightlib-26.05.18-1.21-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="delightful creators delightfulcreators-1.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/jmJ87gsb" title="Delightful Creators">Delightful Creators</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="delightfulcreators-1.2.jar">delightfulcreators-1.2.jar</span>
+</li>
+<li data-side="both" data-name="display delight displaydelight-1.7.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/yXepZhp8" title="Display Delight">Display Delight</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="displaydelight-1.7.0.jar">displaydelight-1.7.0.jar</span>
+</li>
+<li data-side="client" data-name="distant horizons: a level of detail mod distanthorizons-3.1.2-b-1.21.1-fabric-neoforge.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/508933" title="Distant Horizons: A Level of Detail mod">Distant Horizons: A Level of Detail mod</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="DistantHorizons-3.1.2-b-1.21.1-fabric-neoforge.jar">DistantHorizons-3.1.2-b-1.21.1-fabric-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="dye depot dye_depot-2.1.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/dl88rsIq" title="Dye Depot">Dye Depot</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="dye_depot-2.1.0.jar">dye_depot-2.1.0.jar</span>
+</li>
+<li data-side="both" data-name="dye the world! dye_the_world-2.3.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/naUMeOvG" title="Dye The World!">Dye The World!</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="dye_the_world-2.3.2.jar">dye_the_world-2.3.2.jar</span>
+</li>
+<li data-side="client" data-name="dynamic fps dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/335493" title="Dynamic FPS">Dynamic FPS</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar">dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar</span>
+</li>
+<li data-side="client" data-name="dynamic lights [server] [fabric/neoforge] dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/910095" title="Dynamic Lights [Server] [Fabric/NeoForge]">Dynamic Lights [Server] [Fabric/NeoForge]</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar">dynamiclights-v1.9.3-mc1.17-26.2.9-mod.jar</span>
+</li>
+<li data-side="client" data-name="effect timer plus effecttimerplus-neoforge-2.2.7+1.21.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1049882" title="Effect Timer Plus">Effect Timer Plus</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="effecttimerplus-neoforge-2.2.7+1.21.jar">effecttimerplus-neoforge-2.2.7+1.21.jar</span>
+</li>
+<li data-side="both" data-name="effortless building effortlessbuilding-4.1+1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/DYtfQEYj" title="Effortless Building">Effortless Building</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="effortlessbuilding-4.1+1.21.1.jar">effortlessbuilding-4.1+1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="elytra slot elytraslot-neoforge-9.0.2+1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/mSQF1NpT" title="Elytra Slot">Elytra Slot</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="elytraslot-neoforge-9.0.2+1.21.1.jar">elytraslot-neoforge-9.0.2+1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="emi emi-1.1.24+1.21.1+neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/fRiHVvU7" title="EMI">EMI</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="emi-1.1.24+1.21.1+neoforge.jar">emi-1.1.24+1.21.1+neoforge.jar</span>
+</li>
+<li data-side="client" data-name="entity culling entityculling-neoforge-1.10.5-mc1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/NNAgCjsB" title="Entity Culling">Entity Culling</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="entityculling-neoforge-1.10.5-mc1.21.1.jar">entityculling-neoforge-1.10.5-mc1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="expanded delight expandeddelight-0.1.4.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/e9V6wFcR" title="Expanded Delight">Expanded Delight</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="expandeddelight-0.1.4.jar">expandeddelight-0.1.4.jar</span>
+</li>
+<li data-side="client" data-name="explosive enhancement: reforged explosiveenhancement-neoforge-1.21.1-1.1.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/r0camchr" title="Explosive Enhancement: Reforged">Explosive Enhancement: Reforged</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="explosiveenhancement-neoforge-1.21.1-1.1.2.jar">explosiveenhancement-neoforge-1.21.1-1.1.2.jar</span>
+</li>
+<li data-side="both" data-name="farmer&#39;s delight farmersdelight-1.21.1-1.3.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/R2OftAxM" title="Farmer&#39;s Delight">Farmer&#39;s Delight</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="FarmersDelight-1.21.1-1.3.2.jar">FarmersDelight-1.21.1-1.3.2.jar</span>
+</li>
+<li data-side="both" data-name="fast async world save[forge/neo/fabric] fastasyncworldsave-1.21-2.6.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/951499" title="Fast Async World Save[Forge/Neo/Fabric]">Fast Async World Save[Forge/Neo/Fabric]</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="fastasyncworldsave-1.21-2.6.jar">fastasyncworldsave-1.21-2.6.jar</span>
+</li>
+<li data-side="client" data-name="fast ip ping fast-ip-ping-v1.0.11-mc1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/904356" title="Fast IP Ping">Fast IP Ping</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="fast-ip-ping-v1.0.11-mc1.21.1-neoforge.jar">fast-ip-ping-v1.0.11-mc1.21.1-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="fast leaf decay fastleafdecay-35.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/230976" title="Fast Leaf Decay">Fast Leaf Decay</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="fastleafdecay-35.jar">fastleafdecay-35.jar</span>
+</li>
+<li data-side="both" data-name="fastfurnace fastfurnace-1.21.1-9.0.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/299540" title="FastFurnace">FastFurnace</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="FastFurnace-1.21.1-9.0.1.jar">FastFurnace-1.21.1-9.0.1.jar</span>
+</li>
+<li data-side="both" data-name="fastsuite fastsuite-1.21.1-6.0.7.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/475117" title="FastSuite">FastSuite</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="FastSuite-1.21.1-6.0.7.jar">FastSuite-1.21.1-6.0.7.jar</span>
+</li>
+<li data-side="both" data-name="fastworkbench fastworkbench-1.21.1-9.1.3.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/288885" title="FastWorkbench">FastWorkbench</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="FastWorkbench-1.21.1-9.1.3.jar">FastWorkbench-1.21.1-9.1.3.jar</span>
+</li>
+<li data-side="both" data-name="ferritecore ferritecore-7.0.3-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/uXXizFIs" title="FerriteCore">FerriteCore</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="ferritecore-7.0.3-neoforge.jar">ferritecore-7.0.3-neoforge.jar</span>
+</li>
+<li data-side="client" data-name="fix gpu memory leak gpumemleakfix-1.21-1.8.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/882495" title="fix GPU memory leak">fix GPU memory leak</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="gpumemleakfix-1.21-1.8.jar">gpumemleakfix-1.21-1.8.jar</span>
+</li>
+<li data-side="both" data-name="framedblocks framedblocks-10.6.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/wbgfS34j" title="FramedBlocks">FramedBlocks</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="FramedBlocks-10.6.0.jar">FramedBlocks-10.6.0.jar</span>
+</li>
+<li data-side="both" data-name="fzzy config fzzy_config-0.7.6+1.21+neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/hYykXjDp" title="Fzzy Config">Fzzy Config</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="fzzy_config-0.7.6+1.21+neoforge.jar">fzzy_config-0.7.6+1.21+neoforge.jar</span>
+</li>
+<li data-side="both" data-name="geckolib geckolib-neoforge-1.21.1-4.9.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/8BmcQJ2H" title="Geckolib">Geckolib</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="geckolib-neoforge-1.21.1-4.9.1.jar">geckolib-neoforge-1.21.1-4.9.1.jar</span>
+</li>
+<li data-side="both" data-name="glitchcore glitchcore-neoforge-1.21.1-2.1.0.2.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/955399" title="GlitchCore">GlitchCore</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="GlitchCore-neoforge-1.21.1-2.1.0.2.jar">GlitchCore-neoforge-1.21.1-2.1.0.2.jar</span>
+</li>
+<li data-side="both" data-name="iceberg iceberg-1.21.1-neoforge-1.3.2.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/5faXoLqX" title="Iceberg">Iceberg</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="Iceberg-1.21.1-neoforge-1.3.2.jar">Iceberg-1.21.1-neoforge-1.3.2.jar</span>
+</li>
+<li data-side="client" data-name="immediatelyfast immediatelyfast-neoforge-1.6.10+1.21.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/686911" title="ImmediatelyFast">ImmediatelyFast</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="ImmediatelyFast-NeoForge-1.6.10+1.21.1.jar">ImmediatelyFast-NeoForge-1.6.10+1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="inventory sorter inventorysorter-1.21.1-24.0.24.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/240633" title="Inventory Sorter">Inventory Sorter</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="inventorysorter-1.21.1-24.0.24.jar">inventorysorter-1.21.1-24.0.24.jar</span>
+</li>
+<li data-side="client" data-name="iris shaders iris-neoforge-1.8.14-beta.1+mc1.21.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/455508" title="Iris Shaders">Iris Shaders</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="iris-neoforge-1.8.14-beta.1+mc1.21.1.jar">iris-neoforge-1.8.14-beta.1+mc1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="jade 🔍 jade-1.21.1-neoforge-15.10.5.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/nvQzSEkH" title="Jade 🔍">Jade 🔍</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="Jade-1.21.1-NeoForge-15.10.5.jar">Jade-1.21.1-NeoForge-15.10.5.jar</span>
+</li>
+<li data-side="client" data-name="jade addons (neo/forge) jadeaddons-1.21.1-neoforge-6.1.0.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/583345" title="Jade Addons (Neo/Forge)">Jade Addons (Neo/Forge)</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="JadeAddons-1.21.1-NeoForge-6.1.0.jar">JadeAddons-1.21.1-NeoForge-6.1.0.jar</span>
+</li>
+<li data-side="client" data-name="jade sable compat sablejade-1.2.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1530988" title="Jade Sable Compat">Jade Sable Compat</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sablejade-1.2.1.jar">sablejade-1.2.1.jar</span>
+</li>
+<li data-side="both" data-name="just enough items (jei) jei-1.21.1-neoforge-19.27.0.343.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/u6dRKJwZ" title="Just Enough Items (JEI)">Just Enough Items (JEI)</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="jei-1.21.1-neoforge-19.27.0.343.jar">jei-1.21.1-neoforge-19.27.0.343.jar</span>
+</li>
+<li data-side="client" data-name="just enough resources (jer) justenoughresources-neoforge-1.21.1-1.6.0.17.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/uEfK2CXF" title="Just Enough Resources (JER)">Just Enough Resources (JER)</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar">JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar</span>
+</li>
+<li data-side="both" data-name="konkrete konkrete_neoforge_1.9.9_mc_1.21.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/J81TRJWm" title="Konkrete">Konkrete</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="konkrete_neoforge_1.9.9_MC_1.21.jar">konkrete_neoforge_1.9.9_MC_1.21.jar</span>
+</li>
+<li data-side="client" data-name="korean chat patch koreanpatch-neoforge-1.9.6+mc1.21.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/qyulnpBL" title="Korean Chat Patch">Korean Chat Patch</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="koreanpatch-neoforge-1.9.6+mc1.21.jar">koreanpatch-neoforge-1.9.6+mc1.21.jar</span>
+</li>
+<li data-side="both" data-name="kotlin for forge kotlinforforge-5.11.0-all.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/351264" title="Kotlin for Forge">Kotlin for Forge</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="kotlinforforge-5.11.0-all.jar">kotlinforforge-5.11.0-all.jar</span>
+</li>
+<li data-side="client" data-name="libipn libipn-neoforge-1.21.1-6.6.3.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/onSQdWhM" title="libIPN">libIPN</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="libIPN-neoforge-1.21.1-6.6.3.jar">libIPN-neoforge-1.21.1-6.6.3.jar</span>
+</li>
+<li data-side="both" data-name="lithium lithium-neoforge-0.15.3+mc1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/gvQqBUqZ" title="Lithium">Lithium</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="lithium-neoforge-0.15.3+mc1.21.1.jar">lithium-neoforge-0.15.3+mc1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="lithostitched lithostitched-1.7.12-neoforge-21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/XaDC71GB" title="Lithostitched">Lithostitched</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="lithostitched-1.7.12-neoforge-21.1.jar">lithostitched-1.7.12-neoforge-21.1.jar</span>
+</li>
+<li data-side="both" data-name="macaw&#39;s bridges mcw-bridges-3.1.2-mc1.21.1neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/GURcjz8O" title="Macaw&#39;s Bridges">Macaw&#39;s Bridges</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="mcw-bridges-3.1.2-mc1.21.1neoforge.jar">mcw-bridges-3.1.2-mc1.21.1neoforge.jar</span>
+</li>
+<li data-side="both" data-name="mechanicals lib mechanicals-1.21.1-1.1.4.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/ProvjTA7" title="Mechanicals Lib">Mechanicals Lib</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="mechanicals-1.21.1-1.1.4.jar">mechanicals-1.21.1-1.1.4.jar</span>
+</li>
+<li data-side="both" data-name="modernfix modernfix-neoforge-5.27.14+mc1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/nmDcB62a" title="ModernFix">ModernFix</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="modernfix-neoforge-5.27.14+mc1.21.1.jar">modernfix-neoforge-5.27.14+mc1.21.1.jar</span>
+</li>
+<li data-side="client" data-name="more culling moreculling-neoforge-1.21.1-1.0.8.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/51shyZVL" title="More Culling">More Culling</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="moreculling-neoforge-1.21.1-1.0.8.jar">moreculling-neoforge-1.21.1-1.0.8.jar</span>
+</li>
+<li data-side="both" data-name="more delight (for farmer&#39;s delight) moredelight-26.05.20a-1.21-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/znHQQtuU" title="More Delight (for Farmer&#39;s Delight)">More Delight (for Farmer&#39;s Delight)</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="moredelight-26.05.20a-1.21-neoforge.jar">moredelight-26.05.20a-1.21-neoforge.jar</span>
+</li>
+<li data-side="client" data-name="more mouse tweaks moremousetweaks-neoforge-1.1.1+1.21.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1134081" title="More Mouse Tweaks">More Mouse Tweaks</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="moremousetweaks-neoforge-1.1.1+1.21.1.jar">moremousetweaks-neoforge-1.1.1+1.21.1.jar</span>
+</li>
+<li data-side="client" data-name="mouse tweaks mousetweaks-neoforge-mc1.21-2.26.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/60089" title="Mouse Tweaks">Mouse Tweaks</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="MouseTweaks-neoforge-mc1.21-2.26.1.jar">MouseTweaks-neoforge-mc1.21-2.26.1.jar</span>
+</li>
+<li data-side="both" data-name="noisiumforked noisium-neoforge-2.7.0+mc1.21-1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/hasdd01q" title="NoisiumForked">NoisiumForked</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="noisium-neoforge-2.7.0+mc1.21-1.21.1.jar">noisium-neoforge-2.7.0+mc1.21-1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="not enough crashes notenoughcrashes-neoforge-4.4.9+1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/yM94ont6" title="Not Enough Crashes">Not Enough Crashes</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="notenoughcrashes-neoforge-4.4.9+1.21.1.jar">notenoughcrashes-neoforge-4.4.9+1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="observable observable-5.4.4.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/VYRu7qmG" title="Observable">Observable</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="observable-5.4.4.jar">observable-5.4.4.jar</span>
+</li>
+<li data-side="both" data-name="ore harvester oreharvester-1.21.1-1.5.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/Xiv4r347" title="Ore Harvester">Ore Harvester</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="oreharvester-1.21.1-1.5.jar">oreharvester-1.21.1-1.5.jar</span>
+</li>
+<li data-side="both" data-name="packet fixer packetfixer-3.3.1-1.20.5-1.21.x-merged.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/c7m1mi73" title="Packet Fixer">Packet Fixer</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="packetfixer-3.3.1-1.20.5-1.21.X-merged.jar">packetfixer-3.3.1-1.20.5-1.21.X-merged.jar</span>
+</li>
+<li data-side="client" data-name="particle core particle_core-0.3.3+1.21+neoforge.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/985426" title="Particle Core">Particle Core</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="particle_core-0.3.3+1.21+neoforge.jar">particle_core-0.3.3+1.21+neoforge.jar</span>
+</li>
+<li data-side="both" data-name="petrol&#39;s parts petrolsparts-1.21.1-1.2.10.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/AN0CZD9P" title="Petrol&#39;s Parts">Petrol&#39;s Parts</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="petrolsparts-1.21.1-1.2.10.jar">petrolsparts-1.21.1-1.2.10.jar</span>
+</li>
+<li data-side="both" data-name="petrolpark&#39;s library petrolpark-1.21.1-1.4.36.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/ik2WZkTZ" title="Petrolpark&#39;s Library">Petrolpark&#39;s Library</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="petrolpark-1.21.1-1.4.36.jar">petrolpark-1.21.1-1.4.36.jar</span>
+</li>
+<li data-side="both" data-name="placebo placebo-1.21.1-9.9.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/tCkE8p2N" title="Placebo">Placebo</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="Placebo-1.21.1-9.9.1.jar">Placebo-1.21.1-9.9.1.jar</span>
+</li>
+<li data-side="both" data-name="platform platform-neoforge-1.21.1-1.3.3.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/i6fiqm5y" title="Platform">Platform</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="Platform-neoforge-1.21.1-1.3.3.jar">Platform-neoforge-1.21.1-1.3.3.jar</span>
+</li>
+<li data-side="both" data-name="puzzles lib puzzleslib-v21.1.52-1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/QAGBst4M" title="Puzzles Lib">Puzzles Lib</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar">PuzzlesLib-v21.1.52-1.21.1-NeoForge.jar</span>
+</li>
+<li data-side="both" data-name="replanting crops replantingcrops-1.21.1-5.5.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/EXzIPtJo" title="Replanting Crops">Replanting Crops</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="replantingcrops-1.21.1-5.5.jar">replantingcrops-1.21.1-5.5.jar</span>
+</li>
+<li data-side="both" data-name="ritchie&#39;s projectile library ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/B3pb093D" title="Ritchie&#39;s Projectile Library">Ritchie&#39;s Projectile Library</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar">ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar</span>
+</li>
+<li data-side="both" data-name="sable sable-neoforge-1.21.1-2.0.3.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/T9PomCSv" title="Sable">Sable</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="sable-neoforge-1.21.1-2.0.3.jar">sable-neoforge-1.21.1-2.0.3.jar</span>
+</li>
+<li data-side="client" data-name="sable: mass view (create aeronautics) sablemassview-1.0.0.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1518454" title="Sable: Mass view (Create Aeronautics)">Sable: Mass view (Create Aeronautics)</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sablemassview-1.0.0.jar">sablemassview-1.0.0.jar</span>
+</li>
+<li data-side="both" data-name="sable: physics compat sablephysicscompat-1.3.0.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/sZbcIrJb" title="Sable: Physics Compat">Sable: Physics Compat</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="sablephysicscompat-1.3.0.jar">sablephysicscompat-1.3.0.jar</span>
+</li>
+<li data-side="client" data-name="saturn saturn-mc1.21.1-0.1.5.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/670986" title="Saturn">Saturn</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="saturn-mc1.21.1-0.1.5.jar">saturn-mc1.21.1-0.1.5.jar</span>
+</li>
+<li data-side="client" data-name="searchables searchables-neoforge-1.21.1-1.0.2.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/858542" title="Searchables">Searchables</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="Searchables-neoforge-1.21.1-1.0.2.jar">Searchables-neoforge-1.21.1-1.0.2.jar</span>
+</li>
+<li data-side="both" data-name="serene seasons sereneseasons-neoforge-1.21.1-10.1.0.3.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/291874" title="Serene Seasons">Serene Seasons</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="SereneSeasons-neoforge-1.21.1-10.1.0.3.jar">SereneSeasons-neoforge-1.21.1-10.1.0.3.jar</span>
+</li>
+<li data-side="client" data-name="server performance - smooth chunk save smoothchunk-1.21-4.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/582327" title="Server Performance - Smooth Chunk Save">Server Performance - Smooth Chunk Save</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="smoothchunk-1.21-4.1.jar">smoothchunk-1.21-4.1.jar</span>
+</li>
+<li data-side="both" data-name="servercore servercore-neoforge-1.5.19+1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/4WWQxlQP" title="ServerCore">ServerCore</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="servercore-neoforge-1.5.19+1.21.1.jar">servercore-neoforge-1.5.19+1.21.1.jar</span>
+</li>
+<li data-side="client" data-name="sodium sodium-neoforge-0.8.12-beta.2+mc1.21.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/394468" title="Sodium">Sodium</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sodium-neoforge-0.8.12-beta.2+mc1.21.1.jar">sodium-neoforge-0.8.12-beta.2+mc1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="sophisticated backpacks sophisticatedbackpacks-1.21.1-3.25.64.1933.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/422301" title="Sophisticated Backpacks">Sophisticated Backpacks</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sophisticatedbackpacks-1.21.1-3.25.64.1933.jar">sophisticatedbackpacks-1.21.1-3.25.64.1933.jar</span>
+</li>
+<li data-side="both" data-name="sophisticated backpacks create integration sophisticatedbackpackscreateintegration-1.21.1-0.1.7.119.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1238567" title="Sophisticated Backpacks Create Integration">Sophisticated Backpacks Create Integration</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sophisticatedbackpackscreateintegration-1.21.1-0.1.7.119.jar">sophisticatedbackpackscreateintegration-1.21.1-0.1.7.119.jar</span>
+</li>
+<li data-side="both" data-name="sophisticated core sophisticatedcore-1.21.1-1.4.60.2057.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/618298" title="Sophisticated Core">Sophisticated Core</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sophisticatedcore-1.21.1-1.4.60.2057.jar">sophisticatedcore-1.21.1-1.4.60.2057.jar</span>
+</li>
+<li data-side="both" data-name="sophisticated storage sophisticatedstorage-1.21.1-1.5.64.1881.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/619320" title="Sophisticated Storage">Sophisticated Storage</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sophisticatedstorage-1.21.1-1.5.64.1881.jar">sophisticatedstorage-1.21.1-1.5.64.1881.jar</span>
+</li>
+<li data-side="both" data-name="sophisticated storage create integration sophisticatedstoragecreateintegration-1.21.1-0.1.17.132.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1226755" title="Sophisticated Storage Create Integration">Sophisticated Storage Create Integration</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sophisticatedstoragecreateintegration-1.21.1-0.1.17.132.jar">sophisticatedstoragecreateintegration-1.21.1-0.1.17.132.jar</span>
+</li>
+<li data-side="both" data-name="sophisticated storage in motion sophisticatedstorageinmotion-1.21.1-0.10.31.300.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1166930" title="Sophisticated Storage in Motion">Sophisticated Storage in Motion</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sophisticatedstorageinmotion-1.21.1-0.10.31.300.jar">sophisticatedstorageinmotion-1.21.1-0.10.31.300.jar</span>
+</li>
+<li data-side="client" data-name="sound physics remastered sound-physics-remastered-neoforge-1.21.1-1.5.1.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/535489" title="Sound Physics Remastered">Sound Physics Remastered</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="sound-physics-remastered-neoforge-1.21.1-1.5.1.jar">sound-physics-remastered-neoforge-1.21.1-1.5.1.jar</span>
+</li>
+<li data-side="both" data-name="steam &#39;n&#39; rails neoforge railways-0.2.1+neoforge-mc1.21.1.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/L3Jv0QZI" title="Steam &#39;n&#39; Rails Neoforge">Steam &#39;n&#39; Rails Neoforge</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="railways-0.2.1+neoforge-mc1.21.1.jar">railways-0.2.1+neoforge-mc1.21.1.jar</span>
+</li>
+<li data-side="both" data-name="storage drawers storagedrawers-neoforge-1.21.1-13.11.4.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/223852" title="Storage Drawers">Storage Drawers</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="StorageDrawers-neoforge-1.21.1-13.11.4.jar">StorageDrawers-neoforge-1.21.1-13.11.4.jar</span>
+</li>
+<li data-side="both" data-name="terrablender (neoforge) terrablender-neoforge-1.21.1-4.1.0.8.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/940057" title="TerraBlender (NeoForge)">TerraBlender (NeoForge)</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="TerraBlender-neoforge-1.21.1-4.1.0.8.jar">TerraBlender-neoforge-1.21.1-4.1.0.8.jar</span>
+</li>
+<li data-side="both" data-name="vanilla backport vanillabackport-neoforge-1.21.1-1.1.7.10.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/6xwxDTgf" title="Vanilla Backport">Vanilla Backport</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="VanillaBackport-neoforge-1.21.1-1.1.7.10.jar">VanillaBackport-neoforge-1.21.1-1.1.7.10.jar</span>
+</li>
+<li data-side="client" data-name="xaero train map xaerotrainmap-1.0.0.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/1295594" title="Xaero Train Map">Xaero Train Map</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="xaerotrainmap-1.0.0.jar">xaerotrainmap-1.0.0.jar</span>
+</li>
+<li data-side="client" data-name="xaero zoomout xaerozoomout-neoforge-1.21-2.0.0.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/845615" title="Xaero Zoomout">Xaero Zoomout</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="XaeroZoomout-NeoForge-1.21-2.0.0.jar">XaeroZoomout-NeoForge-1.21-2.0.0.jar</span>
+</li>
+<li data-side="client" data-name="xaero&#39;s minimap xaerominimap-neoforge-1.21.1-26.1.0.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/263420" title="Xaero&#39;s Minimap">Xaero&#39;s Minimap</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="xaerominimap-neoforge-1.21.1-26.1.0.jar">xaerominimap-neoforge-1.21.1-26.1.0.jar</span>
+</li>
+<li data-side="client" data-name="xaero&#39;s world map xaeroworldmap-neoforge-1.21.1-1.41.2.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/317780" title="Xaero&#39;s World Map">Xaero&#39;s World Map</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="xaeroworldmap-neoforge-1.21.1-1.41.2.jar">xaeroworldmap-neoforge-1.21.1-1.41.2.jar</span>
+</li>
+<li data-side="both" data-name="yetanotherconfiglib (yacl) yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar">
+  <a class="mod-name" href="https://modrinth.com/mod/1eAoo2KR" title="YetAnotherConfigLib (YACL)">YetAnotherConfigLib (YACL)</a>
+  <span class="mod-side"><span class="vh">대상 </span>양쪽</span>
+  <span class="mod-src"><span class="vh">출처 </span>Modrinth</span>
+  <span class="mod-file" title="yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar">yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar</span>
+</li>
+<li data-side="client" data-name="zume zume-1.2.2.jar">
+  <a class="mod-name" href="https://www.curseforge.com/projects/927564" title="Zume">Zume</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="zume-1.2.2.jar">zume-1.2.2.jar</span>
+</li>
+    </ul>
+    <p class="empty" id="modempty" hidden>일치하는 모드가 없습니다. 검색어를 지우거나 대상을 전체로 바꿔 보세요.</p>
+
+    <h3 class="sub">셰이더</h3>
+    <p class="prose">셰이더 팩은 클라이언트 전용이라 서버에는 설치되지 않습니다.</p>
+    <ul class="modlist shaders">
+<li>
+  <a class="mod-name" href="https://www.curseforge.com/projects/610844">Bliss Shaders</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip">Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip</span>
+</li>
+<li>
+  <a class="mod-name" href="https://www.curseforge.com/projects/678384">Solas Shader</a>
+  <span class="mod-side"><span class="vh">대상 </span>클라이언트</span>
+  <span class="mod-src"><span class="vh">출처 </span>CurseForge</span>
+  <span class="mod-file" title="Solas Shader V3.6.zip">Solas Shader V3.6.zip</span>
+</li>
+    </ul>
+  </section>
+
+  <section class="band wrap" id="notes" aria-labelledby="h-notes">
+    <hr class="rack">
+    <h2 id="h-notes">알아두기</h2>
+    <dl class="notes">
+      <div><dt>서버 주소</dt><dd>이 페이지에는 적지 않습니다. 운영자에게 받으세요.</dd></div>
+      <div><dt>팩 갱신</dt><dd>이 주소의 팩은 바뀌지 않습니다. 구성이 달라지면 새 버전 주소로 게시합니다. 다른 버전은 <a href="../archive/">이전 버전 보기</a>에서 찾을 수 있습니다.</dd></div>
+      <div><dt>루트 주소</dt><dd><code>https://evespimrose.github.io/neopack-site/pack.toml</code> 도 이 팩과 같습니다. 기존 플레이어가 쓰던 주소라서 호환을 위해 고정해 두었습니다.</dd></div>
+      <div><dt>직접 받아야 하는 모드</dt><dd>CurseForge가 외부 설치를 막아 설치기가 직접 받지 못합니다. 설치기가 안내하는 페이지에서 jar를 받아 mods 폴더에 넣어 주세요.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>게시일 2026년 12월 16일. 이 페이지는 팩 파일에서 만들었습니다. 팩은 <a href="https://packwiz.infra.link/">packwiz</a>로 관리합니다.</p>
+  </div>
+</footer>
+<p class="vh" id="copystatus" role="status"></p>
+</body>
+</html>

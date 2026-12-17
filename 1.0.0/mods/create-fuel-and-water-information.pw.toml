@@ -1,0 +1,13 @@
+name = "Create: Fuel & Water Information"
+filename = "cfwinfo-1.9.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "dca18ba1ec12cc7f59534536d7d3618ba0953154"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8327947
+project-id = 1023209
