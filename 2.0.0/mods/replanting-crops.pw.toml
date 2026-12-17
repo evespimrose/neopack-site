@@ -1,0 +1,13 @@
+name = "Replanting Crops"
+filename = "replantingcrops-1.21.1-5.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EXzIPtJo/versions/6fQWc8Vy/replantingcrops-1.21.1-5.7.jar"
+hash-format = "sha512"
+hash = "2ccc75f37647fd562312d75ba122d6f055f6c1e6d9ab4f1f4a748a59ed5087ae4b190e778e0e7ae0f8c9f3b3df45cc4bf0f78f3c37ca04fd8027d13e92490bdd"
+
+[update]
+[update.modrinth]
+mod-id = "EXzIPtJo"
+version = "6fQWc8Vy"

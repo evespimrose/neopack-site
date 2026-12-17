@@ -1,0 +1,13 @@
+name = "Fast Async World Save[Forge/Neo/Fabric]"
+filename = "fastasyncworldsave-1.21.1-2.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "efa81a09577139e181ce5ae8f645edd9dfeddf15"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10220664
+project-id = 951499

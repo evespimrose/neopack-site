@@ -1,0 +1,13 @@
+name = "Xaero Zoomout"
+filename = "XaeroZoomout-NeoForge-1.21-2.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "cb806c146d4234e103e0ce595d502abca01f7d9e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5475121
+project-id = 845615

@@ -1,0 +1,13 @@
+name = "Fast IP Ping"
+filename = "fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "28c2356b5b95e3e1829234efc12f2b6b31581d4e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10221522
+project-id = 904356

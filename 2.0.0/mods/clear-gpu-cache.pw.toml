@@ -1,0 +1,13 @@
+name = "Clear Gpu Cache"
+filename = "cleargpucache-1.0.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "76073c866c09cc8245b449e26c8fb08312f2dfd3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6435989
+project-id = 978783

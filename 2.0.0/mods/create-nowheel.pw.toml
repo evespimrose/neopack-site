@@ -1,0 +1,13 @@
+name = "Create: Nowheel"
+filename = "nowheel-2.1.1+1.21.1neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "83c6885a3e980ffbd458e89b6e5bcceb410e6840"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8942574
+project-id = 1544167
