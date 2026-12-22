@@ -1,0 +1,13 @@
+name = "Replanting Crops"
+filename = "replantingcrops-1.21.1-5.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2e8d1e92d37b7ce220ebd0e7e89519592a9b1052"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9033003
+project-id = 367051

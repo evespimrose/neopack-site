@@ -1,0 +1,13 @@
+name = "Create: Linked Icons"
+filename = "linkedicons-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "89f6233b497a41cd5ada1b667749ccfa055ea279"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7953025
+project-id = 1519217

@@ -1,0 +1,13 @@
+name = "Create: Colorful Pipes"
+filename = "colorfulpipes-2.4.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0f7175a26bf81f00693f79ca25f886d5fa624758"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8855179
+project-id = 1487757

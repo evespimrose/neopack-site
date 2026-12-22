@@ -1,0 +1,13 @@
+name = "Colorful Depot"
+filename = "colorful_depot-1.4.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a008aa0326bd867e213154eb9b24f0913b7c5522"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8855493
+project-id = 1546561

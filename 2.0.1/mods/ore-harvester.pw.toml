@@ -1,0 +1,13 @@
+name = "Ore Harvester"
+filename = "oreharvester-1.21.1-2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "362afd4d9fd07650578cb4cee92e75ac85861d65"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9511893
+project-id = 1022944

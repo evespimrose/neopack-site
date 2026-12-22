@@ -1,0 +1,13 @@
+name = "Create: Colorful Catalysts"
+filename = "colorful_catalysts-2.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7408c7c9b322519f93026864c16a57dad9ff33c2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8913762
+project-id = 1465243
