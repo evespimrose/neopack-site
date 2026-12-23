@@ -1,0 +1,13 @@
+name = "Neo"
+author = "neo"
+version = "2.0.2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "52eda377c09ffcf4a055cf3eeee05ae135b662a07e7e0a19f9b40365f5a6797d"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

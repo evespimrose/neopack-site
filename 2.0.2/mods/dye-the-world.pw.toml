@@ -1,0 +1,13 @@
+name = "Dye The World!"
+filename = "dye_the_world-2.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "07e7ac84be4215f5d3cda2e2cb1ed49df992bf8d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9099600
+project-id = 1135725

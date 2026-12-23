@@ -1,0 +1,13 @@
+name = "Create:Belt Tweaker"
+filename = "create_belt_tweaker-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cee172019ddb2bd06a2d35dd133a16d6967d0958"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6843134
+project-id = 1319997

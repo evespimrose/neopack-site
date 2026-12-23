@@ -1,0 +1,13 @@
+name = "Concurrent Chunk Management Engine (NeoForge)"
+filename = "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.112.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f557e9db8db10ee4013572a1a14e2b07b08a0562"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8313886
+project-id = 533097

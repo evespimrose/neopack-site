@@ -1,0 +1,13 @@
+name = "Create: Colored Controllers"
+filename = "createcoloredcontrollers-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "80941e30020b4d72d8c4f488d64e8c520efe08b5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8331597
+project-id = 1581349
